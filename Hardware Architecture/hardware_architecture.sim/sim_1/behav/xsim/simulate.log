@@ -1,0 +1,24 @@
+Time resolution is 1 ps
+y[0] = -42, expected = -42
+y[1] = -177, expected = -177
+y[2] = -406, expected = -406
+y[3] = -352, expected = -352
+y[4] = 668, expected = 668
+y[5] = 2960, expected = 2960
+y[6] = 5845, expected = 5845
+y[7] = 7884, expected = 7884
+y[8] = 7884, expected = 7884
+y[9] = 5845, expected = 5845
+y[10] = 2960, expected = 2960
+y[11] = 668, expected = 668
+y[12] = -352, expected = -352
+y[13] = -406, expected = -406
+y[14] = -177, expected = -177
+y[15] = -42, expected = -42
+--------------------------------------------------
+Impulse-response test finished.
+Outputs checked = 16
+Errors          = 0
+RESULT: PASS
+--------------------------------------------------
+$finish called at time : 505 ns : File "D:/Paripath/PS_2/2. Hardware Architecture/hardware_architecture/hardware_architecture.srcs/sim_1/new/tb_fir16_symmetric_q15.v" Line 113

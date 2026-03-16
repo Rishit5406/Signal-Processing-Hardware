@@ -1,0 +1,10 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "E:/Vivado/2025.1/Vivado/data/rsb/busdef" \
+"../../../../hardware_architecture.srcs/sources_1/new/fir16_symmetric_q15.v" \
+"../../../../hardware_architecture.srcs/sim_1/new/tb_fir16_symmetric_q15.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

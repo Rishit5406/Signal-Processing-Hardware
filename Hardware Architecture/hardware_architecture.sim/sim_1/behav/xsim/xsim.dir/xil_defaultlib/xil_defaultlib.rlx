@@ -1,0 +1,7 @@
+0.7
+2020.2
+May 22 2025
+00:13:55
+D:/Paripath/PS_2/2. Hardware Architecture/hardware_architecture/hardware_architecture.sim/sim_1/behav/xsim/glbl.v,1741209010,verilog,,,,glbl,,,,,,,,
+D:/Paripath/PS_2/2. Hardware Architecture/hardware_architecture/hardware_architecture.srcs/sim_1/new/tb_fir16_symmetric_q15.v,1773662097,verilog,,,,tb_fir16_symmetric_q15,,,E:/Vivado/2025.1/Vivado/data/rsb/busdef,,,,,
+D:/Paripath/PS_2/2. Hardware Architecture/hardware_architecture/hardware_architecture.srcs/sources_1/new/fir16_symmetric_q15.v,1773662057,verilog,,D:/Paripath/PS_2/2. Hardware Architecture/hardware_architecture/hardware_architecture.srcs/sim_1/new/tb_fir16_symmetric_q15.v,,fir16_symmetric_q15,,,E:/Vivado/2025.1/Vivado/data/rsb/busdef,,,,,
