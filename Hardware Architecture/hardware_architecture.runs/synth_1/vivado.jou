@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Mon Mar 16 17:45:09 2026
+# Process ID         : 45204
+# Current directory  : D:/Paripath/PS_2/2. Hardware Architecture/hardware_architecture/hardware_architecture.runs/synth_1
+# Command line       : vivado.exe -log fir16_symmetric_q15.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source fir16_symmetric_q15.tcl
+# Log file           : D:/Paripath/PS_2/2. Hardware Architecture/hardware_architecture/hardware_architecture.runs/synth_1/fir16_symmetric_q15.vds
+# Journal file       : D:/Paripath/PS_2/2. Hardware Architecture/hardware_architecture/hardware_architecture.runs/synth_1\vivado.jou
+# Running On         : LAPTOP-TFH1JK10
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i7-13700HX
+# CPU Frequency      : 2304 MHz
+# CPU Physical cores : 16
+# CPU Logical cores  : 24
+# Host memory        : 16858 MB
+# Swap memory        : 23686 MB
+# Total Virtual      : 40544 MB
+# Available Virtual  : 2756 MB
+#-----------------------------------------------------------
+source fir16_symmetric_q15.tcl -notrace
